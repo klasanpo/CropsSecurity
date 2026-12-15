@@ -1,0 +1,25 @@
+{
+  "format": 1,
+  "request_id": "req_1847a24bbac95e3642995e7b4f9c56e0",
+  "product": "portex",
+  "created_at": "2026-12-15T00:24:51Z",
+  "fingerprint": "sha256:f966b8dd9e0933763dabc61051915a9e34a0d1f8797daef45a6a377d5ed76e2b",
+  "fingerprint_version": 1,
+  "architecture": "amd64",
+  "machine": {
+    "environment": "aws",
+    "manufacturer": "Amazon EC2",
+    "product_name": "t3.xlarge",
+    "product_serial": "ec2df6c8-4c60-8a8b-72eb-df3b99afcdc1",
+    "product_uuid": "ec2df6c8-4c60-8a8b-72eb-df3b99afcdc1",
+    "board_vendor": "Amazon EC2",
+    "bios_vendor": "Amazon EC2",
+    "bios_version": "1.0",
+    "bios_date": "10/16/2017",
+    "machine_id": "ec2df6c84c608a8b72ebdf3b99afcdc1",
+    "cpu": "Intel(R) Xeon(R) Platinum 8259CL CPU @ 2.50GHz",
+    "kernel": "6.18.65-133.195.amzn2023.x86_64",
+    "virtualization": "aws"
+  },
+  "installer_public_key": "fE0EM7VmjZYdfKJEH7o2L/xCJW7syMgrlfrMxDTlS38="
+}
